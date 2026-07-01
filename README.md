@@ -1,11 +1,8 @@
-# <h1 align="center">Hi 👋, I'm Md. Farhan Khan</h1>
-
-<h3 align="center">🚀 AI/ML Engineer | Full Stack Web Developer | Java Developer</h3>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer;Full+Stack+Web+Developer;Java+Developer;Open+to+Internships;Open+to+Work;Always+Learning+New+Technologies" alt="Typing SVG" />
+ <p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=900&lines=Hi+👋+I'm+Md.+Farhan+Khan;🚀+AI+%7C+ML+Engineer;💻+Full+Stack+Developer;☕+Java+Developer;🌍+Open+to+Work+%26+Internships;⚡+Learning+Every+Day;🔥+Code+%7C+Create+%7C+Innovate" alt="Typing SVG"/>
+</p><p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=900&lines=Hi+👋+I'm+Md.+Farhan+Khan;🚀+AI+%7C+ML+Engineer;💻+Full+Stack+Developer;☕+Java+Developer;🌍+Open+to+Work+%26+Internships;⚡+Learning+Every+Day;🔥+Code+%7C+Create+%7C+Innovate" alt="Typing SVG"/>
 </p>
-
 ---
 
 ## 👨‍💻 About Me
