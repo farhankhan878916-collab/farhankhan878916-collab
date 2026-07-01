@@ -1,7 +1,9 @@
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=900&lines=Hi+👋+I'm+Md.+Farhan+Khan;🚀+AI+%7C+ML+Engineer;💻+Full+Stack+Developer;☕+Java+Developer;🌍+Open+to+Work+%26+Internships;⚡+Learning+Every+Day;🔥+Code+%7C+Create+%7C+Innovate" alt="Typing SVG"/>
 </p>
-
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&lines=🚀+AI%2FML+Engineer;💻+Full+Stack+Web+Developer;☕+Java+Developer;🤖+Building+AI-Powered+Applications;🌐+Open+to+Internships;📚+Always+Learning+New+Technologies;🔥+Passionate+Problem+Solver;✨+Turning+Ideas+Into+Reality" alt="Typing SVG"/>
+</p>
 ## 👨‍💻 About Me
 
 🎓 Computer Science Student
